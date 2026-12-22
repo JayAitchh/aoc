@@ -10,6 +10,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
     match day {
         1 => days::day1::solve(&input),
+        2 => days::day2::solve(&input),
         _ => panic!("Invalid day: {day}"),
     }
 

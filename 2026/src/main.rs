@@ -9,10 +9,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let input = std::fs::read_to_string(path)?;
 
     match day {
-        1 => {
-            days::day1::part_one(&input);
-            days::day1::part_two(&input);
-        }
+        1 => days::day1::solve(&input),
         _ => panic!("Invalid day: {day}"),
     }
 

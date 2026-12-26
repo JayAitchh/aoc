@@ -30,7 +30,7 @@ fn part_one(input: &str) {
 }
 
 fn part_two(input: &str) {
-    for mut line in input.lines() {
+    for line in input.lines() {
         let mut map: HashMap<char, u32> = HashMap::with_capacity(PATTERN.len());
         let mut sum: u32 = 0;
         let mut pos = 0;
